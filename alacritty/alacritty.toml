@@ -3,20 +3,20 @@
 size = 13.0
 
 [font.bold]
-family = "Atkinson Hyperlegible Mono"
-style = "Medium"
+family = "AtkynsonMono Nerd Font Mono"
+style = "Regular"
 
 [font.bold_italic]
-family = "Atkinson Hyperlegible Mono"
-style = "Medium Italic"
+family = "AtkynsonMono Nerd Font Mono"
+style = "Italic"
 
 [font.italic]
-family = "Atkinson Hyperlegible Mono"
-style = "ExtraLight Italic"
+family = "AtkynsonMono Nerd Font Mono"
+style = "Light Italic"
 
 [font.normal]
-family = "Atkinson Hyperlegible Mono"
-style = "ExtraLight"
+family = "AtkynsonMono Nerd Font Mono"
+style = "Light"
 
 [[keyboard.bindings]]
 action = "CreateNewWindow"
