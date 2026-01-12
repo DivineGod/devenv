@@ -9,11 +9,11 @@ set ando_comment $_ando_italic$_ando_dim(set_color brcyan)
 set ando_normal (set_color normal)
 
 # Default appearance options. Override in config.fish if you want.
-set --query ando_git_clean        || set --global ando_git_clean ◯
-set --query ando_git_dirty        || set --global ando_git_dirty ◯
-set --query ando_git_ahead        || set --global ando_git_ahead "↑"
-set --query ando_git_behind       || set --global ando_git_behind "↓"
-set --query ando_git_ahead_behind || set --global ando_git_ahead_behind "⇅"
+set --query ando_git_clean        || set --global ando_git_clean " "
+set --query ando_git_dirty        || set --global ando_git_dirty " "
+set --query ando_git_ahead        || set --global ando_git_ahead " "
+set --query ando_git_behind       || set --global ando_git_behind " "
+set --query ando_git_ahead_behind || set --global ando_git_ahead_behind "󰿤 "
 
 if ! set -q ando_status_ok
     set --global ando_status_ok green
@@ -45,20 +45,19 @@ function __ando_abort_check
     end
 end
 
-
 function __ando_vi_indicator
     if [ $fish_key_bindings = "fish_vi_key_bindings" ]
         switch $fish_bind_mode
             case insert
-                echo -n 'ᚦ'
+                echo -n '󰏪'
             case default
-                echo -n 'ᛝ'
+                echo -n ''
             case visual
-                echo -n 'ᛄ'
+                echo -n ' '
             case replace_one
-                echo -n 'ᚱ'
+                echo -n ''
             case replace
-                echo -n 'ᚱ'
+                echo -n ''
         end
     end
 end
